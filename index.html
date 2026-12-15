@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sadul Mateen Syed — Sr. Network Security Engineer</title>
+<meta name="description" content="Sadul Mateen Syed, Sr. Network Security Engineer with 10+ years in enterprise and service-provider networking and security: routing and switching, next-gen firewalls, load balancing, SD-WAN and data center fabrics.">
+<meta property="og:title" content="Sadul Mateen Syed — Sr. Network Security Engineer">
+<meta property="og:description" content="10+ years in enterprise networking and security. Routing & switching, Palo Alto, F5, SD-WAN, data center.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://saadulmateensyed.github.io/">
+<meta property="og:image" content="https://saadulmateensyed.github.io/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The engineer you call when the network can't go down. Zero trust. Zero downtime. Sadul Mateen Syed, Sr. Network Security Engineer.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b1b33">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&display=swap">
+<link rel="canonical" href="https://saadulmateensyed.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1b33'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='700' fill='%2322d3ee' text-anchor='middle'%3ESS%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #f5f7fa;
+    --card: #ffffff;
+    --text: #0f1b2d;
+    --muted: #434e62;
+    --line: #dfe4ec;
+    --accent: #0e6f86;
+    --accent-hover: #0a5668;
+    --accent-soft: #e3f3f6;
+    --on-accent: #ffffff;
+    --navy: #0b1b33;
+    --navy-2: #12294b;
+    --cyan: #22d3ee;
+    --radius: 14px;
+    --font-head: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0a1322;
+      --card: #101d31;
+      --text: #e6edf7;
+      --muted: #b3c0d3;
+      --line: #1f2f48;
+      --accent: #22d3ee;
+      --accent-hover: #67e8f9;
+      --accent-soft: #10304a;
+      --on-accent: #0b1b33;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-padding-top: 56px; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--text);
+    background: var(--bg);
+  }
+  a { color: var(--accent); }
+  h1, h2, h3, .headline, .stat-num { font-family: var(--font-head); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  @media (max-width: 560px) { .wrap { padding: 0 20px; } }
+  .prose { max-width: 760px; }
+  main:focus { outline: none; }
+  p, li { text-wrap: pretty; }
+
+  /* Keyboard focus: always visible */
+  a:focus-visible, summary:focus, .btn:focus-visible {
+    outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px;
+  }
+
+  /* Skip link: hidden until Tab reaches it */
+  .skip {
+    position: absolute; left: 16px; top: -60px; z-index: 20;
+    background: var(--cyan); color: var(--navy); font-weight: 700; text-decoration: none;
+    padding: 10px 16px; border-radius: 8px;
+  }
+  .skip:focus { top: 8px; }
+
+  /* Top nav (dark, frames the page) */
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(11, 27, 51, .94);
+    -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(255, 255, 255, .08);
+  }
+  nav a:focus-visible { outline-color: var(--cyan); }
+  nav .wrap {
+    display: flex; gap: 18px; overflow-x: auto;
+    padding-top: 2px; padding-bottom: 2px;
+    white-space: nowrap;
+    scrollbar-width: none;
+  }
+  nav .wrap::-webkit-scrollbar { display: none; }
+  nav a {
+    display: inline-flex; align-items: center; min-height: 44px;
+    color: #b9c6d8; text-decoration: none; font-size: 15px; font-weight: 500;
+    box-shadow: inset 0 -2px 0 transparent; transition: color .15s, box-shadow .15s;
+  }
+  nav a:hover { color: #ffffff; }
+  nav a[aria-current="true"] { color: var(--cyan); box-shadow: inset 0 -2px 0 var(--cyan); }
+  nav a:focus-visible { outline-offset: -2px; }
+
+  /* Hero: navy band with a live network behind it */
+  .hero {
+    position: relative; overflow: hidden; isolation: isolate;
+    background: radial-gradient(1200px 600px at 85% 20%, #16365f 0%, transparent 60%), linear-gradient(180deg, var(--navy) 0%, #0d2140 100%);
+    color: #e9f0fa; padding: 72px 0 80px;
+  }
+  .hero .net { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; opacity: .55; }
+  .net .link { stroke: rgba(148, 197, 255, .16); stroke-width: 1.2; fill: none; }
+  .net .flow { stroke: var(--cyan); stroke-width: 2; fill: none; stroke-linecap: round; stroke-dasharray: 10 190; animation: flow 5s linear infinite; }
+  .net .flow.f2 { animation-duration: 6.5s; animation-delay: -2s; }
+  .net .flow.f3 { animation-duration: 4.2s; animation-delay: -1s; }
+  .net .node { fill: #0d2140; stroke: rgba(148, 197, 255, .45); stroke-width: 1.5; }
+  .net .node.hot { stroke: var(--cyan); }
+  @keyframes flow { to { stroke-dashoffset: -200; } }
+  .hero-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 56px; align-items: center; }
+  @media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; gap: 40px; } .hero { padding: 48px 0 56px; } }
+
+  .now {
+    display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .14); border-radius: 999px;
+    padding: 6px 14px; font-size: 14px; color: #c3cfe0; margin: 0 0 26px;
+  }
+  .now b { color: #ffffff; font-weight: 600; }
+  .now .dot { display: inline-block; vertical-align: middle; margin: -2px 8px 0 0; width: 8px; height: 8px; border-radius: 50%; background: #34d27b; box-shadow: 0 0 0 3px rgba(52, 210, 123, .22); }
+  .now .sep { color: #7f8ea6; }
+  .now .open { color: #6ee7a8; font-weight: 600; }
+  @media (max-width: 560px) {
+    .now { border-radius: 12px; padding: 8px 14px; row-gap: 2px; }
+    .now .sep { display: none; }
+    .now .open { padding-left: 16px; }
+  }
+  .hero .headline { font-size: clamp(2.2rem, 5.4vw, 3.6rem); font-weight: 800; line-height: 1.06; letter-spacing: -0.025em; margin: 0 0 22px; color: #ffffff; }
+  .hero .headline em { font-style: normal; color: var(--cyan); white-space: nowrap; }
+  .hero .headline { margin-bottom: 14px; }
+  .hero .motto { display: inline-block; margin: 0 0 26px; padding: 6px 12px; font-size: 15px; font-weight: 600; letter-spacing: .02em;
+    color: #a5f3fc; background: rgba(34, 211, 238, .08); border-left: 3px solid var(--cyan); border-radius: 0 6px 6px 0; }
+  .hero h1 { font-size: clamp(1.3rem, 3vw, 1.6rem); line-height: 1.25; margin: 0 0 2px; color: #ffffff; }
+  .hero .role { font-size: 1.1rem; color: var(--cyan); font-weight: 600; margin: 0 0 16px; }
+  .hero .tagline { color: #c3cfe0; max-width: 560px; margin: 0 0 28px; font-size: 1.06rem; }
+  .vendors { margin: 30px 0 0; font-size: 13px; color: #9fb0c8; letter-spacing: .02em; }
+  .vendors span { display: inline-block; margin: 6px 14px 0 0; color: #dbe5f3; font-weight: 600; font-size: 14.5px; }
+
+  /* Packet journey (scroll graphic) */
+  .journey { position: fixed; z-index: 9; pointer-events: none; opacity: 0; transition: opacity .35s ease; }
+  .journey.show { opacity: 1; }
+  .journey .track { position: absolute; background: var(--line); border-radius: 2px; }
+  .journey .fill { position: absolute; left: 0; top: 0; background: linear-gradient(180deg, var(--accent), var(--cyan)); border-radius: 2px; }
+  .journey .packet { position: absolute; width: 14px; height: 14px; margin: -7px 0 0 -7px; }
+  .journey .packet i { position: absolute; inset: 0; border-radius: 4px; background: var(--cyan); transform: rotate(45deg);
+    box-shadow: 0 0 0 4px rgba(34, 211, 238, .25), 0 0 18px 4px rgba(34, 211, 238, .55); animation: blink 1.6s ease-in-out infinite; }
+  @keyframes blink { 50% { box-shadow: 0 0 0 7px rgba(34, 211, 238, .12), 0 0 26px 8px rgba(34, 211, 238, .35); } }
+  .journey .stop { position: absolute; display: flex; align-items: center; gap: 10px; top: calc(var(--sf) * 100%); }
+  @media (max-width: 1359px) { .journey .stop { left: calc(40px + (100% - 80px) * var(--sf)); } }
+  .journey .ico { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; flex: none;
+    background: var(--card); border: 1.5px solid var(--line); color: var(--muted); transition: background .25s, border-color .25s, color .25s, box-shadow .25s; }
+  .journey .ico svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .journey .lbl { font-size: 12.5px; font-weight: 600; color: var(--muted); white-space: nowrap; transition: color .25s; }
+  .journey .stop.on .ico { border-color: var(--accent); color: var(--accent); }
+  .journey .stop.here .ico { background: var(--accent); border-color: var(--accent); color: var(--on-accent); box-shadow: 0 0 0 5px var(--accent-soft); }
+  .journey .stop.on .lbl { color: var(--text); }
+  .journey .status { position: absolute; margin: 0; font-size: 12px; font-weight: 600; color: var(--muted); white-space: nowrap; }
+  .journey .status b { color: #f59e0b; }
+  .journey.done .status b { color: #16a34a; }
+
+  /* wide screens: a vertical path in the left margin */
+  @media (min-width: 1360px) {
+    .journey { left: max(20px, calc((100vw - 1120px) / 2 - 150px)); top: 22vh; height: 56vh; width: 130px; }
+    .journey .track { left: 16px; top: 0; bottom: 0; width: 3px; margin-left: -1.5px; }
+    .journey .fill { width: 100%; height: var(--p, 0%); }
+    .journey .packet { left: 1.5px; top: var(--p, 0%); }
+    .journey .stop { left: -1px; transform: translateY(-50%); }
+    .journey .status { left: 0; top: calc(100% + 30px); }
+  }
+  /* narrower screens: a slim horizontal path under the menu */
+  @media (max-width: 1359px) {
+    html { scroll-padding-top: 100px; }
+    .journey { left: 0; right: 0; top: 49px; height: 46px; background: rgba(245, 247, 250, .94); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+    .journey .track { left: 40px; right: 40px; top: 50%; height: 3px; margin-top: -1.5px; }
+    .journey .fill { height: 100%; width: var(--p, 0%); }
+    .journey .packet { top: 1.5px; left: var(--p, 0%); }
+    .journey .stop { top: 50% !important; transform: translate(-50%, -50%); }
+    .journey .ico { width: 30px; height: 30px; border-radius: 9px; }
+    .journey .ico svg { width: 16px; height: 16px; }
+    .journey .lbl, .journey .status { display: none; }
+  }
+  @media (max-width: 1359px) and (prefers-color-scheme: dark) { .journey { background: rgba(10, 19, 34, .94); } }
+  @media (prefers-reduced-motion: reduce) { .journey, .journey .ico, .journey .lbl { transition: none; } .journey .packet i { animation: none; } }
+  @media print { .journey { display: none; } }
+
+  /* Photo */
+  .portrait { justify-self: end; width: min(100%, 380px); margin: 0; position: relative; }
+  /* a clear layer over the photo, so right-click and drag hit it instead of the image */
+  .portrait::after { content: ""; position: absolute; inset: 0; }
+  .portrait img { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: none; }
+  /* no frame: the photo's edges fade into the hero */
+  .portrait img {
+    display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 12%, #000 88%, transparent 100%), linear-gradient(180deg, transparent 0, #000 10%, #000 78%, transparent 100%);
+    -webkit-mask-composite: source-in;
+            mask-image: linear-gradient(90deg, transparent 0, #000 12%, #000 88%, transparent 100%), linear-gradient(180deg, transparent 0, #000 10%, #000 78%, transparent 100%);
+            mask-composite: intersect;
+  }
+  @media (max-width: 860px) { .portrait { justify-self: start; width: min(72%, 300px); } }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 11px 20px; border-radius: 10px;
+    background: var(--accent); color: var(--on-accent); text-decoration: none; font-weight: 700;
+    border: 1px solid var(--accent);
+    transition: transform .15s ease, background-color .15s ease, box-shadow .15s ease, border-color .15s ease;
+  }
+  .btn:hover { background: var(--accent-hover); border-color: var(--accent-hover); transform: translateY(-2px); box-shadow: 0 8px 20px rgba(14, 111, 134, .28); }
+  .btn:active { transform: translateY(0) scale(.98); box-shadow: none; }
+  .btn.ghost { background: transparent; color: var(--accent); }
+  .btn.ghost:hover { background: var(--accent-soft); color: var(--accent); }
+  .hero .btn { background: var(--cyan); border-color: var(--cyan); color: var(--navy); }
+  .hero .btn:hover { background: #67e8f9; border-color: #67e8f9; box-shadow: 0 8px 24px rgba(34, 211, 238, .3); }
+  .hero .btn.ghost { background: transparent; color: #ffffff; border-color: rgba(255, 255, 255, .35); }
+  .hero .btn.ghost:hover { background: rgba(255, 255, 255, .08); border-color: #ffffff; }
+  .hero a:focus-visible { outline-color: var(--cyan); }
+  @media (max-width: 560px) { .hero .btns .btn { flex: 1 1 100%; } }
+  @media (prefers-reduced-motion: reduce) {
+    .btn, nav a { transition: none; } .btn:hover, .btn:active { transform: none; }
+    .net .flow { animation: none; stroke-dasharray: none; opacity: .35; }
+  }
+
+  .btn svg { width: 18px; height: 18px; margin-right: 8px; flex: none; }
+
+  /* Sections */
+  section { padding: 72px 0; border-top: 1px solid var(--line); }
+  main > section:first-child { border-top: 0; }
+  h2 { font-size: clamp(1.7rem, 3vw, 2.15rem); letter-spacing: -0.02em; line-height: 1.15; margin: 0 0 14px; }
+  .lead { color: var(--muted); font-size: 1.08rem; max-width: 620px; margin: 0 0 8px; }
+  h3 { font-size: 1.08rem; margin: 0 0 4px; }
+  .mono { font-family: ui-monospace, "Cascadia Code", Consolas, "SFMono-Regular", Menlo, monospace; }
+
+  /* Heading on the left, content on the right */
+  .split { display: grid; grid-template-columns: 1fr 1.7fr; gap: 56px; align-items: start; }
+  @media (max-width: 900px) { .split { grid-template-columns: 1fr; gap: 24px; } }
+
+  /* What I do: a numbered list, no boxes */
+  .numbered { list-style: none; margin: 0; padding: 0; }
+  .numbered li { display: grid; grid-template-columns: 3.2rem 1fr; gap: 8px; padding: 22px 0; border-top: 1px solid var(--line); }
+  .numbered li:last-child { border-bottom: 1px solid var(--line); }
+  .numbered .n { font-size: 14px; color: var(--accent); padding-top: 4px; }
+  .numbered h3 { font-size: 1.2rem; margin: 0 0 6px; }
+  .numbered p { color: var(--muted); margin: 0; }
+
+  /* Results: plain figures between two rules */
+  #results { padding-top: 0; border-top: 0; }
+  .figures { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 2px solid var(--text); border-bottom: 1px solid var(--line); }
+  .figures div { padding: 26px 24px 28px; border-left: 1px solid var(--line); }
+  .figures div:first-child { border-left: 0; padding-left: 0; }
+  .stat-num { display: block; font-size: clamp(2.2rem, 4.4vw, 3rem); font-weight: 800; line-height: 1; letter-spacing: -0.03em; color: var(--text); margin-bottom: 10px; }
+  .figures span { font-size: 15px; color: var(--muted); display: block; max-width: 22ch; }
+  @media (max-width: 860px) {
+    .figures { grid-template-columns: 1fr 1fr; }
+    .figures div:nth-child(3) { border-left: 0; padding-left: 0; }
+    .figures div:nth-child(n+3) { border-top: 1px solid var(--line); }
+  }
+  @media (max-width: 420px) {
+    .figures { grid-template-columns: 1fr; }
+    .figures div { border-left: 0; padding-left: 0; }
+    .figures div + div { border-top: 1px solid var(--line); }
+  }
+
+  /* Case studies: one row each, written as a short story */
+  #cases .lead { margin-bottom: 28px; }
+  .case { display: grid; grid-template-columns: 1fr 1.7fr; gap: 56px; padding: 34px 0; border-top: 1px solid var(--line); }
+  .case:last-child { border-bottom: 1px solid var(--line); }
+  @media (max-width: 900px) { .case { grid-template-columns: 1fr; gap: 10px; } }
+  .case .route { font-size: 15px; color: var(--accent); margin: 0 0 8px; }
+  .case .where { font-size: 14.5px; color: var(--muted); margin: 0; }
+  .case h3 { font-size: 1.3rem; line-height: 1.3; margin: 0 0 10px; }
+  .case p { margin: 0 0 12px; }
+  .case .outcome { color: var(--muted); margin: 0; }
+  .case .outcome b { color: var(--text); }
+
+  /* Highlights: a plain two-column list */
+  .highlights { display: grid; grid-template-columns: 1fr 1fr; column-gap: 48px; }
+  @media (max-width: 680px) { .highlights { grid-template-columns: 1fr; } }
+  .hl { padding: 18px 0; border-top: 1px solid var(--line); }
+  .hl h3 { font-size: 1.02rem; margin-bottom: 4px; }
+  .hl p { color: var(--muted); font-size: 15px; margin: 0; }
+  /* Experience timeline */
+  .timeline { position: relative; padding-left: 22px; }
+  .timeline::before { content: ""; position: absolute; left: 5px; top: 6px; bottom: 6px; width: 2px; background: var(--line); }
+  .job { position: relative; padding: 0 0 30px; }
+  .job:last-child { padding-bottom: 0; }
+  .job::before {
+    content: ""; position: absolute; left: -22px; top: 7px;
+    width: 12px; height: 12px; border-radius: 50%;
+    background: var(--bg); border: 3px solid var(--accent);
+  }
+  .job .company { font-weight: 600; color: var(--accent); }
+  .job .meta { font-size: 14px; color: var(--muted); margin: 2px 0 8px; }
+  .job ul { margin: 6px 0 10px; padding-left: 20px; }
+  .job li { margin-bottom: 6px; }
+  .job .tags { margin-top: 6px; }
+  details { margin-top: 4px; }
+  summary { display: inline-flex; align-items: center; min-height: 44px; cursor: pointer; color: var(--accent); font-weight: 600; font-size: 15px; list-style: none; }
+  summary:hover { color: var(--accent-hover); text-decoration: underline; text-underline-offset: 3px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: "+ "; }
+  details[open] summary::before { content: "− "; }
+  details[open] summary { margin-bottom: 4px; }
+  summary .less, details[open] summary .more { display: none; }
+  details[open] summary .less { display: inline; }
+
+  /* Skills */
+  .skills-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 680px) { .skills-grid { grid-template-columns: 1fr; } }
+  .skill-group { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+  .skill-group h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-bottom: 10px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 7px; }
+  .tag { background: var(--accent-soft); color: var(--text); padding: 3px 11px; border-radius: 999px; font-size: 13.5px; }
+
+  /* Cards */
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 20px; display: flex; flex-direction: column;
+  }
+  .card .thumb {
+    height: 130px; border-radius: 8px; margin-bottom: 14px;
+    background: var(--accent-soft); display: grid; place-items: center;
+    color: var(--muted); font-size: 14px;
+  }
+  .card p { color: var(--muted); font-size: 15px; flex: 1; }
+  .card .tags { margin-top: 8px; }
+  .cards + .cards { margin-top: 16px; }
+  .card.featured { border-top: 4px solid var(--accent); }
+  .card.featured h3 { font-size: 1.2rem; line-height: 1.35; margin-bottom: 10px; }
+  .card.featured p { flex: none; }
+  .kicker { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--accent); margin-bottom: 6px; }
+  .results { margin: 0 0 12px; padding-left: 20px; font-size: 15px; }
+  .results li { margin-bottom: 5px; }
+
+  /* Lists */
+  .plain { list-style: none; padding: 0; margin: 0; }
+  .plain li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .plain li:last-child { border-bottom: none; }
+  .subhead { margin: 26px 0 4px; display: flex; align-items: center; gap: 8px; }
+  .subhead h3 { font-size: 1rem; margin: 0; }
+  .badge { font-size: 12px; font-weight: 600; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 9px; }
+  .inactive b { font-weight: 600; color: var(--muted); }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; }
+  @media (max-width: 680px) { .two-col { grid-template-columns: 1fr; gap: 0; } .two-col > div + div { margin-top: 32px; } }
+
+  footer { padding: 32px 0 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+
+  @media print {
+    nav, .btns, .net, .portrait { display: none; }
+    .hero { background: none; color: #000; padding: 0 0 16px; }
+    .hero .headline, .hero h1, .hero .tagline, .now, .now b { color: #000; }
+    details { display: block; }
+    details > * { display: block !important; }
+    summary { display: none !important; }
+    body { background: #fff; font-size: 13px; }
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<nav aria-label="Sections">
+  <div class="wrap">
+    <a href="#solve">What I do</a>
+    <a href="#about">About</a>
+    <a href="#cases">Case studies</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#credentials">Certifications</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <!-- Background: a faint network with traffic flowing along the links -->
+  <svg class="net" viewBox="0 0 1440 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+    <path class="link" d="M60 520 L300 420 L560 470 L820 330 L1080 380 L1380 220"/>
+    <path class="link" d="M300 420 L420 230 L700 160 L820 330"/>
+    <path class="link" d="M700 160 L980 110 L1180 70"/>
+    <path class="link" d="M980 110 L1080 380 L1240 560"/>
+    <path class="link" d="M560 470 L700 600 L1240 560 L1380 220"/>
+    <path class="link" d="M120 160 L420 230"/>
+    <path class="flow"    d="M60 520 L300 420 L560 470 L820 330 L1080 380 L1380 220"/>
+    <path class="flow f2" d="M120 160 L420 230 L700 160 L980 110 L1180 70"/>
+    <path class="flow f3" d="M560 470 L700 600 L1240 560 L1380 220"/>
+    <circle class="node" cx="300" cy="420" r="6"/><circle class="node" cx="560" cy="470" r="5"/>
+    <circle class="node hot" cx="820" cy="330" r="7"/><circle class="node" cx="1080" cy="380" r="6"/>
+    <circle class="node" cx="420" cy="230" r="5"/><circle class="node hot" cx="700" cy="160" r="6"/>
+    <circle class="node" cx="980" cy="110" r="5"/><circle class="node" cx="1240" cy="560" r="6"/>
+    <circle class="node" cx="700" cy="600" r="5"/><circle class="node hot" cx="1380" cy="220" r="6"/>
+    <circle class="node" cx="120" cy="160" r="4"/><circle class="node" cx="1180" cy="70" r="4"/>
+  </svg>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="now"><span><span class="dot" aria-hidden="true"></span>Currently: <b>Network Engineer IV at Charter Communications</b></span><span class="sep" aria-hidden="true">·</span><span class="open">Open to C2C opportunities</span></p>
+      <p class="headline">The engineer you call when the network <em>can't go down.</em></p>
+      <p class="motto mono">Zero trust. Zero downtime.</p>
+      <h1>Sadul Mateen Syed</h1>
+      <p class="role">Sr. Network Security Engineer · United States</p>
+      <p class="tagline">10+ years designing, securing and running enterprise and service-provider networks, from firewall migrations to data center fabrics and cloud security.</p>
+      <div class="btns">
+        <a class="btn" href="#contact">Get in touch</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/syedsadulmateen/" target="_blank" rel="noopener" aria-label="Request my résumé on LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg>Request résumé</a>
+      </div>
+      <p class="vendors">Hands-on with<br><span>Cisco</span><span>Palo Alto</span><span>Juniper</span><span>Arista</span><span>F5</span><span>Zscaler</span><span>AWS</span></p>
+    </div>
+    <figure class="portrait">
+      <img src="photo.jpg" alt="Sadul Mateen Syed" width="720" height="900" draggable="false">
+    </figure>
+  </div>
+</header>
+
+<!-- Packet journey: a data packet travels this path as you scroll.
+     Each stop lights up when its matching section reaches the screen. -->
+<aside class="journey" aria-hidden="true">
+  <div class="track"><div class="fill"></div><div class="packet"><i></i></div></div>
+  <div class="stop" data-for="solve">
+    <span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c.8-4 3.8-6 7.5-6s6.7 2 7.5 6"/></svg></span>
+    <span class="lbl">User</span>
+  </div>
+  <div class="stop" data-for="cases">
+    <span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M3 9.3h18M3 14.7h18M9 4v5.3M15 9.3v5.4M9 14.7V20"/></svg></span>
+    <span class="lbl">Firewall</span>
+  </div>
+  <div class="stop" data-for="experience">
+    <span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="8" rx="1.5"/><path d="M7 12h.01M10 12h.01M13 12h.01M8 4l-2 2 2 2M16 20l2-2-2-2M6 6h6M18 18h-6"/></svg></span>
+    <span class="lbl">Core switch</span>
+  </div>
+  <div class="stop" data-for="skills">
+    <span class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="5" rx="1"/><rect x="4" y="9.5" width="16" height="5" rx="1"/><rect x="4" y="16" width="16" height="5" rx="1"/><path d="M7.5 5.5h.01M7.5 12h.01M7.5 18.5h.01"/></svg></span>
+    <span class="lbl">Data center</span>
+  </div>
+  <div class="stop" data-for="projects">
+    <span class="ico"><svg viewBox="0 0 24 24"><path d="M7 18.5h10.5a4 4 0 0 0 .6-7.96A6 6 0 0 0 6.6 9.6 4.5 4.5 0 0 0 7 18.5z"/></svg></span>
+    <span class="lbl">Cloud</span>
+  </div>
+  <p class="status"><b>●</b> <span>In transit</span></p>
+</aside>
+
+<main class="wrap" id="main" tabindex="-1">
+
+  <!-- ============ WHAT I DO ============ -->
+  <section id="solve">
+    <div class="split">
+      <div>
+        <h2>What I do</h2>
+        <p class="lead">I work as a contractor, and teams usually bring me in for one of these four things.</p>
+      </div>
+      <ol class="numbered">
+        <li><span class="n mono">01</span><div>
+          <h3>Firewall migrations</h3>
+          <p>Most of the firewalls I work on end up on Palo Alto. I've moved Cisco ASA and Check Point estates over, with policy managed in Panorama and HA failover tested before anything goes live.</p>
+        </div></li>
+        <li><span class="n mono">02</span><div>
+          <h3>Networks that stay up</h3>
+          <p>A lot of my day is routing and switching: BGP, OSPF, vPC, HSRP and VRRP for failover, and VXLAN/EVPN spine-leaf fabrics in the data center. At Charter that means service-provider networks that run 24/7.</p>
+        </div></li>
+        <li><span class="n mono">03</span><div>
+          <h3>Security and compliance</h3>
+          <p>Zscaler for zero-trust access, Splunk and QRadar for monitoring, and controls written against NIST 800-53, PCI-DSS and ISO 27001.</p>
+        </div></li>
+        <li><span class="n mono">04</span><div>
+          <h3>Automation</h3>
+          <p>Python and Ansible for configuration work nobody should do by hand twice, REST APIs to tie tools together, and Lambda playbooks for incident response on AWS.</p>
+        </div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ RESULTS ============ -->
+  <section id="results" aria-label="Results">
+    <div class="figures">
+      <div><b class="stat-num" data-count="10" data-suffix="+">10+</b><span>Years in enterprise and service-provider networks</span></div>
+      <div><b class="stat-num">0</b><span>Data lost moving Cisco ASA firewalls to Palo Alto</span></div>
+      <div><b class="stat-num" data-count="99.9" data-suffix="%" data-decimals="1">99.9%</b><span>Uptime for AWS cloud applications</span></div>
+      <div><b class="stat-num" data-count="40" data-suffix="%">40%</b><span>Faster threat detection and response with Lambda automation</span></div>
+    </div>
+  </section>
+  <!-- ============ ABOUT ============ -->
+  <section id="about">
+    <h2>About me</h2>
+    <div class="prose">
+    <p>I'm a network and security engineer with more than 10 years of hands-on experience designing, implementing, optimizing and troubleshooting enterprise data networks, service-provider systems and a wide range of LAN/WAN environments. I currently work at Charter Communications, where I support large-scale data center, backbone and customer connectivity networks around the clock.</p>
+    <p>My core work is routing and switching on Cisco, Juniper, Arista and Aruba platforms, combined with next-generation firewalls (Palo Alto, Check Point, Cisco ASA, Juniper SRX), application delivery on F5 BIG-IP and Citrix NetScaler, and secure connectivity through IPsec/SSL VPNs, SD-WAN and Zscaler zero-trust access. I've led firewall migrations, data center switching upgrades and load-balancer migrations from planning through cutover.</p>
+    <p>I also have a strong security background. I hold an M.S. in Cybersecurity, have worked as a security analyst on AWS, and have hands-on experience with SIEM, vulnerability management and compliance frameworks such as NIST 800-53, ISO 27001 and PCI-DSS. I use Python, Ansible and REST APIs to automate network configuration and tooling, and I'm currently pursuing a Doctor of Education in Computer Science.</p>
+    </div>
+  </section>
+
+  <!-- ============ CASE STUDIES ============ -->
+  <section id="cases">
+    <h2>Case studies</h2>
+    <p class="lead">Three projects, told the way I'd tell them in an interview.</p>
+
+    <article class="case">
+      <div>
+        <p class="route mono">cisco-asa → palo-alto</p>
+        <p class="where">Auctus United Services · 2015–2017</p>
+      </div>
+      <div>
+        <h3>A firewall migration with zero data loss</h3>
+        <p>The job was to move the company's Cisco ASA firewalls to Palo Alto without losing anything in the cutover. I migrated the firewalls, switched on advanced threat protection, built GlobalProtect VPN gateways for remote access and sent the firewall logs to Panorama so they lived in one place.</p>
+        <p class="outcome">Result: <b>zero data loss</b>, a <b>40%</b> smaller attack surface, <b>50%</b> better remote-access capability and incident response <b>25%</b> faster.</p>
+      </div>
+    </article>
+
+    <article class="case">
+      <div>
+        <p class="route mono">netscaler → f5 big-ip</p>
+        <p class="where">Auctus United Services · 2015–2017</p>
+      </div>
+      <div>
+        <h3>27+ applications moved to F5</h3>
+        <p>Same company, different box. Business applications were running on Citrix NetScaler and needed to move to F5 BIG-IP LTM. I rebuilt each one on the F5 side: virtual servers, pools, iRules, profiles and persistence settings.</p>
+        <p class="outcome">Result: <b>27+</b> applications migrated and <b>120+</b> virtual servers built.</p>
+      </div>
+    </article>
+
+    <article class="case">
+      <div>
+        <p class="route mono">on-prem → aws</p>
+        <p class="where">Amazon Development Centre India · 2020–2021</p>
+      </div>
+      <div>
+        <h3>Keeping AWS workloads up and locked down</h3>
+        <p>I was on the security side while servers and applications moved to AWS. I ran health checks and audits, watched EC2 security events in CloudWatch, CloudTrail and GuardDuty, tightened IAM with role-based access and MFA, encrypted S3, and wrote incident-response playbooks with Security Hub and Lambda.</p>
+        <p class="outcome">Result: <b>99.9%</b> uptime for cloud applications, <b>30%</b> lower unauthorized-access risk and <b>25%</b> lower operating costs.</p>
+      </div>
+    </article>
+  </section>
+  <!-- ============ HIGHLIGHTS ============ -->
+  <section id="highlights">
+    <h2>Career highlights</h2>
+    <div class="highlights">
+      <div class="hl">
+        <h3>10+ years across enterprise &amp; service-provider networks</h3>
+        <p>Hands-on testing, troubleshooting, implementing, optimizing and maintaining enterprise data networks, service-provider systems and a broad range of LAN/WAN communication systems.</p>
+      </div>
+      <div class="hl">
+        <h3>Multi-vendor routing &amp; switching</h3>
+        <p>Cisco Catalyst (3560, 3850, 4500, 6500), Nexus (2K–9K) and routers (3800, 4000, 7300, ASR 9000), plus HPE/Aruba CX, Meraki and CloudGenix. Cisco IOS installs and upgrades, RIP, EIGRP, OSPF and BGP (iBGP/eBGP), with traffic filtering through standard and extended ACLs, distribute-lists, prefix-lists and route-maps.</p>
+      </div>
+      <div class="hl">
+        <h3>Layer 2 design &amp; high availability</h3>
+        <p>Complex Layer 2 builds with VLANs, VTP, EtherChannel and STP/RSTP/MST, redundancy with HSRP, VRRP and GLBP, and Virtual Switching System (VSS) on Catalyst 6509 for both user and server segments.</p>
+      </div>
+      <div class="hl">
+        <h3>Next-generation data centers</h3>
+        <p>VXLAN and EVPN on Arista 7000 series in the core, VXLAN overlay with IS-IS underlay on Nexus 9K spine-leaf fabrics, and Cisco ACI configuration and operations across tenants, bridge domains, EPGs, VTEPs, VNIs and VRFs.</p>
+      </div>
+      <div class="hl">
+        <h3>Juniper platforms</h3>
+        <p>Installing, configuring and troubleshooting Juniper MX480/MX960 routers, EX2200–EX8200 switches and SRX100/SRX650/SRX4600 firewalls.</p>
+      </div>
+      <div class="hl">
+        <h3>Firewalls &amp; secure connectivity</h3>
+        <p>Palo Alto (PA-2K, 3K, 5K), Cisco ASA and F5 LTM/GTM: failover, DMZ zoning, NAT/PAT and access policies. Expert in site-to-site and remote-access IPsec and SSL VPNs using IKE and PKI, along with SecurID, SSL and SSH.</p>
+      </div>
+      <div class="hl">
+        <h3>Zero trust &amp; web application security</h3>
+        <p>Zscaler ZIA and ZPA, including tunnels to Zscaler ZENs for zero-trust network access, and web application controls covering the OWASP Top 10, rate limiting, bot protection and IP/geo-location filtering.</p>
+      </div>
+      <div class="hl">
+        <h3>Enterprise wireless</h3>
+        <p>Cisco and Aruba wireless controllers: AP groups, profiles, Instant APs, RF tuning across 2.4 and 5 GHz and 802.11a/b/g/n/ac, BYOD policies and Cisco ISE integration for 802.1X authentication.</p>
+      </div>
+      <div class="hl">
+        <h3>Security monitoring &amp; threat management</h3>
+        <p>SIEM with QRadar and Splunk, vulnerability management with Rapid7, Qualys and Nexpose, threat management with FireEye, email security with Barracuda, and SolarWinds NPM/SAM monitoring. Implement and monitor firewall policy, identify risks and build mitigation plans.</p>
+      </div>
+      <div class="hl">
+        <h3>Compliance &amp; risk</h3>
+        <p>Built NIST 800-53, FISMA, FedRAMP, HITRUST CSF and HIPAA requirements into security policies and procedures. Reviewed and updated System Security Plans (NIST SP 800-18), Risk Assessments (SP 800-30) and Security Assessment Reports (SP 800-53A).</p>
+      </div>
+      <div class="hl">
+        <h3>Network automation</h3>
+        <p>Python and Ansible playbooks to automate network configuration, and REST APIs to integrate network tools.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="timeline">
+
+      <div class="job">
+        <h3>Network Engineer IV</h3>
+        <div class="company">Charter Communications · DIS Connectivity, DC Customer Ops</div>
+        <div class="meta">Apr 2025 – Present · Greenwood Village, CO</div>
+        <ul>
+          <li>Administer and troubleshoot enterprise switches, routers and firewalls from Cisco, Palo Alto, Check Point, Aruba, F5 and Citrix, keeping the network reliable 24/7.</li>
+          <li>Configure and maintain Cisco ISR/ASR routers and Catalyst/Nexus switches (N9K/N7K/N5K/N2K) for LAN/WAN routing, QoS and security features.</li>
+          <li>Design dynamic routing: BGP (iBGP/eBGP with route reflectors and communities), OSPFv2/v3 (area design, stub/NSSA) and EIGRP for traffic engineering.</li>
+          <li>Deploy and manage Palo Alto firewalls (PA-3060, PA-5220, PA-850) through Panorama: security zones, virtual routers, NAT and SSL decryption.</li>
+        </ul>
+        <details>
+          <summary><span class="more">More detail</span><span class="less">Show less</span></summary>
+          <ul>
+            <li>Integrated Palo Alto WildFire, URL filtering and threat prevention to reduce zero-day exposure across enterprise networks.</li>
+            <li>Administer Check Point gateways with SmartConsole and Provider-1/SmartDomain Manager: security rules, VPN tunnels and HA clusters.</li>
+            <li>Implement F5 BIG-IP LTM/GTM for global and local load balancing, SSL offload and iRules-based traffic steering; configure Citrix ADC for load balancing, application security and GSLB.</li>
+            <li>Plan, build and maintain site-to-site (IPsec/IKEv2) and remote-access (SSL/IPsec) VPNs for branch and partner connectivity.</li>
+            <li>Deploy and support Aruba CX switches and Aruba wireless controllers (Mobility Master, 7200 series), with ClearPass for NAC and AirWave for monitoring.</li>
+            <li>Work with SD-WAN (Viptela, Prisma SD-WAN) and NFV deployments to optimize cloud and hybrid connectivity.</li>
+            <li>Run security assessments and implement IDS/IPS, DLP and SIEM integrations (QRadar, Splunk); author and enforce policies aligned with PCI-DSS, NIST and ISO 27001.</li>
+            <li>Provide Tier II/III escalation support for TCP/IP, DNS, DHCP, multicast, VLANs, VRFs, ACLs and HA protocols (HSRP, VRRP, BFD).</li>
+          </ul>
+        </details>
+        <div class="tags">
+          <span class="tag">Cisco ASR/ISR</span><span class="tag">Nexus</span><span class="tag">Palo Alto</span><span class="tag">Panorama</span><span class="tag">Check Point R80</span><span class="tag">F5 LTM/GTM</span><span class="tag">Citrix ADC</span><span class="tag">Aruba CX</span><span class="tag">SD-WAN</span><span class="tag">BGP</span><span class="tag">OSPF</span>
+        </div>
+      </div>
+
+      <div class="job">
+        <h3>Network Engineer III</h3>
+        <div class="company">Charter Communications · CBO Service Transition</div>
+        <div class="meta">Apr 2024 – Mar 2025 · Greenwood Village, CO</div>
+        <ul>
+          <li>Directed end-to-end migration of Cisco ASA firewalls to Palo Alto (PA-3220/5220), including BGP enablement, Panorama (M-200/M-500) device group and template deployment, and HA failover validation.</li>
+          <li>Engineered large-scale backbone and data center networks on Cisco ASR (9922, 9010), Nexus (5548, 56128P, 7010, 9336C-FX2, 9504), A10 Thunder and F5 BIG-IP (i7800/5250).</li>
+          <li>Designed and upgraded Nexus 7010 switching with vPC and peer-link redundancy, and migrated NX-OS from 5.x to 9.3.</li>
+          <li>Implemented security policies and ACLs across Cisco ASA-5585, Palo Alto 3220 and Juniper SRX4100/5800 firewalls.</li>
+        </ul>
+        <details>
+          <summary><span class="more">More detail</span><span class="less">Show less</span></summary>
+          <ul>
+            <li>Architected load balancing and application delivery with F5 VIPs, Citrix ADC integrations and Cisco ISE policy synchronization in HA clusters.</li>
+            <li>Optimized routing and redundancy with BGP, OSPFv2/v3, route redistribution, prefix filtering and BFD across multi-site environments.</li>
+            <li>Led adoption of WildFire, SSL decryption, URL filtering and IPS/IDS integrations with QRadar and Splunk, significantly reducing detection and response times.</li>
+            <li>Drove configuration baselines, hardening standards and streamlined incident/change workflows in Aletheia, Jira and Remedy.</li>
+            <li>Ran proof-of-concept and lab validation of Prisma SD-WAN, Aruba wireless and NFV solutions.</li>
+            <li>Mentored junior engineers, ran peer reviews and delivered Tier 3 escalation support; produced documentation, topology diagrams and runbooks.</li>
+          </ul>
+        </details>
+        <div class="tags">
+          <span class="tag">ASR 9000</span><span class="tag">Nexus 7K/9K</span><span class="tag">vPC</span><span class="tag">Palo Alto</span><span class="tag">Juniper SRX</span><span class="tag">A10 Thunder</span><span class="tag">F5</span><span class="tag">Cisco ISE</span><span class="tag">BFD</span>
+        </div>
+      </div>
+
+      <div class="job">
+        <h3>Network Engineer IV</h3>
+        <div class="company">Charter Communications · APS PaaS/NaaS Operations</div>
+        <div class="meta">Apr 2023 – Apr 2024 · Greenwood Village, CO</div>
+        <ul>
+          <li>Configured and maintained Palo Alto firewalls (PA-3060/3220): rules, zone-based security, IPsec/SSL VPNs, App-ID and URL filtering, threat prevention and WildFire.</li>
+          <li>Replaced aging Check Point infrastructure with Palo Alto next-gen appliances, improving application inspection and security posture.</li>
+          <li>Designed and maintained F5 BIG-IP LTM and GTM: VIPs, virtual servers, iRules and code upgrades.</li>
+        </ul>
+        <details>
+          <summary><span class="more">More detail</span><span class="less">Show less</span></summary>
+          <ul>
+            <li>Administered Check Point gateways (SmartDomain Manager, Provider-1, VSX), ran audits and provided Tier 3 support for critical firewall issues.</li>
+            <li>Installed Palo Alto PA-3060 firewalls in data centers and provided L3 troubleshooting for router, switch and firewall connectivity.</li>
+            <li>Implemented OSPF/EIGRP redistribution, HSRP tuning and BGP attribute manipulation (weight, local preference).</li>
+            <li>Analyzed traffic with Wireshark, CA Spectrum and firewall logs to troubleshoot security and L2/L3 issues.</li>
+            <li>Standardized firewall policies and ran baseline configuration audits, reducing misconfigurations.</li>
+            <li>Worked with vendors on hardware testing, security policy design and backup/disaster-recovery implementations.</li>
+          </ul>
+        </details>
+        <div class="tags">
+          <span class="tag">Palo Alto</span><span class="tag">Check Point VSX</span><span class="tag">F5 LTM/GTM</span><span class="tag">OSPF</span><span class="tag">EIGRP</span><span class="tag">BGP</span><span class="tag">Wireshark</span>
+        </div>
+      </div>
+
+      <div class="job">
+        <h3>Intern, Infrastructure Services</h3>
+        <div class="company">Kroll</div>
+        <div class="meta">Jun 2022 – Aug 2022 · Chicago, IL</div>
+        <ul>
+          <li>Ran vulnerability assessments, categorized findings by severity and helped implement remediation, contributing to a 30% reduction in high-risk vulnerabilities.</li>
+          <li>Monitored and mitigated threats with Proofpoint, Trend Micro and IBM QRadar; managed patching and tickets in Qualys, cutting incident response time by 30%.</li>
+          <li>Performed network scans and penetration tests with Metasploit, OWASP ZAP, Nmap and Nessus under senior engineers.</li>
+          <li>Supported compliance assessments for SOX, NIST 800-53, NIST 800-171 and ISO 27001, and remediated OWASP Top 10 issues within 48 hours.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">QRadar</span><span class="tag">Qualys</span><span class="tag">Nessus</span><span class="tag">Metasploit</span><span class="tag">Nmap</span><span class="tag">NIST</span>
+        </div>
+      </div>
+
+      <div class="job">
+        <h3>Security Analyst</h3>
+        <div class="company">Amazon Development Centre India</div>
+        <div class="meta">May 2020 – Aug 2021 · Hyderabad, India</div>
+        <ul>
+          <li>Ran performance audits and health checks on AWS infrastructure, maintaining 99.9% uptime for cloud applications.</li>
+          <li>Monitored EC2 security events with CloudWatch, CloudTrail and GuardDuty, reducing incident response time by 20%.</li>
+          <li>Enforced IAM role-based access, MFA and S3 encryption (SSE-S3, SSE-KMS), reducing unauthorized-access risk by 30%.</li>
+          <li>Helped migrate servers and applications to AWS with Auto Scaling, Elastic Load Balancing and VPC segmentation, lowering operating costs by 25%.</li>
+        </ul>
+        <details>
+          <summary><span class="more">More detail</span><span class="less">Show less</span></summary>
+          <ul>
+            <li>Built incident-response playbooks with AWS Security Hub and Lambda automation, cutting detection and response times by 40%.</li>
+            <li>Secured networks with Security Groups, NACLs and VPC Flow Logs, monitoring for traffic anomalies.</li>
+            <li>Performed vulnerability assessments and penetration tests with Nessus, Qualys and WebInspect.</li>
+            <li>Implemented controls aligned with NIST 800-53, CIS AWS Foundations and ISO 27001, reaching 98% adherence to best practices.</li>
+          </ul>
+        </details>
+        <div class="tags">
+          <span class="tag">AWS</span><span class="tag">IAM</span><span class="tag">GuardDuty</span><span class="tag">Security Hub</span><span class="tag">Lambda</span><span class="tag">VPC</span>
+        </div>
+      </div>
+
+      <div class="job">
+        <h3>L2 Network Engineer</h3>
+        <div class="company">Auctus United Services</div>
+        <div class="meta">Jun 2017 – Feb 2020 · Hyderabad, India</div>
+        <ul>
+          <li>Configured, maintained and troubleshot Cisco LAN/WAN routers and Catalyst/Nexus (N2K, N5K, N7K) switches to client requirements.</li>
+          <li>Designed and consulted on client network solutions: LAN/WAN architecture, security policies and performance optimization.</li>
+          <li>Configured OSPF, BGP, EIGRP, MPLS, static and policy-based routing, using route-maps, distribute lists and administrative distance.</li>
+          <li>Provided Tier II/III support for L2/L3 protocols with root-cause analysis on complex incidents.</li>
+        </ul>
+        <details>
+          <summary><span class="more">More detail</span><span class="less">Show less</span></summary>
+          <ul>
+            <li>Administered VLANs, port security, trunking, STP, inter-VLAN routing and LAN security.</li>
+            <li>Implemented NAT/PAT, ACLs, VPNs and firewall policies on Cisco ASA and Check Point.</li>
+            <li>Designed HSRP, VRRP and GLBP redundancy and upgraded internet connectivity for bandwidth and reliability.</li>
+            <li>Planned, tested and rolled out network equipment and IOS upgrades.</li>
+          </ul>
+        </details>
+        <div class="tags">
+          <span class="tag">Cisco Catalyst</span><span class="tag">Nexus</span><span class="tag">MPLS</span><span class="tag">Cisco ASA</span><span class="tag">Check Point</span><span class="tag">HSRP/VRRP/GLBP</span>
+        </div>
+      </div>
+
+      <div class="job">
+        <h3>Network Security Administrator</h3>
+        <div class="company">Auctus United Services</div>
+        <div class="meta">Jun 2015 – May 2017 · Hyderabad, India</div>
+        <ul>
+          <li>Migrated Cisco ASA firewalls to Palo Alto with zero data loss, and configured advanced threat protection that reduced the attack surface by 40%.</li>
+          <li>Migrated 27+ applications from NetScaler to F5 BIG-IP LTM, building 120+ virtual servers, pools, iRules, profiles and persistence settings.</li>
+          <li>Set up GlobalProtect VPN gateways, improving remote access capability by 50%.</li>
+          <li>Forwarded firewall logs to Panorama, improving log management by 40% and incident response time by 25%.</li>
+        </ul>
+        <details>
+          <summary><span class="more">More detail</span><span class="less">Show less</span></summary>
+          <ul>
+            <li>Configured security protocols on Cisco NGFW 5500 series and Palo Alto, contributing to a 30% drop in security incidents.</li>
+            <li>Managed PKI for secure authentication of 500+ users.</li>
+            <li>Configured high-availability links between Cisco firewalls to minimize downtime.</li>
+            <li>Maintained Cisco switches and routers (Catalyst 2900–6500, ISR, Nexus 2K–9K), F5 BIG-IP and Palo Alto firewalls.</li>
+            <li>Built custom Splunk configurations to parse and index multiple log formats.</li>
+          </ul>
+        </details>
+        <div class="tags">
+          <span class="tag">Palo Alto</span><span class="tag">GlobalProtect</span><span class="tag">F5 LTM</span><span class="tag">NetScaler</span><span class="tag">PKI</span><span class="tag">Splunk</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills">
+    <h2>Technical skills</h2>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h3>Routing protocols</h3>
+        <div class="tags">
+          <span class="tag">BGP (iBGP/eBGP)</span><span class="tag">OSPFv2/v3</span><span class="tag">EIGRP</span><span class="tag">IS-IS</span><span class="tag">RIP</span><span class="tag">MPLS</span><span class="tag">BFD</span><span class="tag">Route-maps &amp; prefix-lists</span><span class="tag">Multicast</span><span class="tag">IPv4 / IPv6</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Switching &amp; LAN</h3>
+        <div class="tags">
+          <span class="tag">VLANs / 802.1Q</span><span class="tag">STP / RSTP / MST</span><span class="tag">VTP</span><span class="tag">EtherChannel (LACP/PAgP)</span><span class="tag">vPC</span><span class="tag">VSS</span><span class="tag">HSRP / VRRP / GLBP</span><span class="tag">QoS</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Router &amp; switch platforms</h3>
+        <div class="tags">
+          <span class="tag">Cisco ASR 9000</span><span class="tag">Cisco ISR</span><span class="tag">Catalyst 3850–6500</span><span class="tag">Nexus 2K–9K</span><span class="tag">Juniper MX / EX</span><span class="tag">Arista 7000</span><span class="tag">Aruba CX</span><span class="tag">HPE</span><span class="tag">Meraki MX</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Data center &amp; WAN</h3>
+        <div class="tags">
+          <span class="tag">VXLAN / EVPN</span><span class="tag">Cisco ACI</span><span class="tag">Spine-leaf</span><span class="tag">SD-WAN (Viptela, Prisma, CloudGenix)</span><span class="tag">VPLS</span><span class="tag">NFV</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Firewalls &amp; security</h3>
+        <div class="tags">
+          <span class="tag">Palo Alto &amp; Panorama</span><span class="tag">Check Point</span><span class="tag">Cisco ASA</span><span class="tag">Juniper SRX</span><span class="tag">Zscaler ZIA / ZPA</span><span class="tag">IPsec / SSL VPN</span><span class="tag">GlobalProtect</span><span class="tag">Cisco ISE / 802.1X</span><span class="tag">TACACS+ / RADIUS</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Load balancing</h3>
+        <div class="tags">
+          <span class="tag">F5 BIG-IP LTM / GTM</span><span class="tag">iRules</span><span class="tag">Citrix ADC / NetScaler</span><span class="tag">A10 Thunder</span><span class="tag">GSLB</span><span class="tag">SSL offload</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Wireless</h3>
+        <div class="tags">
+          <span class="tag">Cisco WLC</span><span class="tag">Aruba Mobility Master</span><span class="tag">ClearPass NAC</span><span class="tag">AirWave</span><span class="tag">802.11 a/b/g/n/ac</span><span class="tag">BYOD</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Monitoring &amp; SIEM</h3>
+        <div class="tags">
+          <span class="tag">SolarWinds (NPM, NCM)</span><span class="tag">Cisco Prime</span><span class="tag">Wireshark</span><span class="tag">NetFlow</span><span class="tag">Splunk</span><span class="tag">IBM QRadar</span><span class="tag">Azure Sentinel</span><span class="tag">Datadog</span><span class="tag">New Relic</span><span class="tag">Cribl Stream</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Automation &amp; cloud</h3>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">Ansible</span><span class="tag">REST APIs</span><span class="tag">AWS (VPC, IAM, GuardDuty)</span><span class="tag">GNS3</span><span class="tag">Linux</span><span class="tag">IOS / IOS-XR / IOS-XE / NX-OS</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>Vulnerability &amp; compliance</h3>
+        <div class="tags">
+          <span class="tag">Qualys</span><span class="tag">Nessus</span><span class="tag">Rapid7 InsightVM</span><span class="tag">NIST 800-53</span><span class="tag">ISO 27001</span><span class="tag">PCI-DSS</span><span class="tag">FedRAMP</span><span class="tag">HIPAA</span><span class="tag">OWASP Top 10</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="cards">
+      <article class="card featured">
+        <div class="kicker">M.S. Cybersecurity final project · Mercy University · Aug – Dec 2022</div>
+        <h3>An Infrastructure for Mining the Web for Cyber Threat Intelligence Based on Machine Learning</h3>
+        <p>A machine-learning framework that gives security analysts one view of the whole cyber-threat intelligence lifecycle. It helps them find, investigate, assess, extract, integrate and share threat intelligence from clear, deep and dark websites, forums, marketplaces, social networks and trusted structured sources. It's open source, uses automated n-gram analysis to discover threats, and installs its data collectors (web crawlers, site scrapers, domain downloaders and social media monitors) without any management.</p>
+        <ul class="results">
+          <li>Improved analyst efficiency by about <b>70%</b> across the threat-intelligence lifecycle.</li>
+          <li>Automated n-gram analysis with ML models reaching <b>90% precision</b>.</li>
+          <li>Built in Python with scikit-learn, NLTK and TensorFlow, increasing processing speed by <b>80%</b>.</li>
+          <li>Built data pipelines for large volumes of unstructured data, plus REST APIs to connect to online sources faster.</li>
+          <li>Deployed on AWS with privacy-compliant security controls and <b>99.9% uptime</b>.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">NLTK</span><span class="tag">TensorFlow</span><span class="tag">REST APIs</span><span class="tag">AWS</span><span class="tag">Threat intelligence</span><span class="tag">Web crawling</span>
+        </div>
+      </article>
+    </div>
+    <!-- To add more projects later, paste this below and fill it in:
+    <div class="cards">
+      <article class="card">
+        <h3>Project title</h3>
+        <p>Short description of the problem, what you built, and the result.</p>
+        <div class="tags"><span class="tag">Tech</span><span class="tag">Tech</span></div>
+      </article>
+    </div>
+    -->
+  </section>
+
+  <!-- ============ CREDENTIALS ============ -->
+  <section id="credentials">
+    <div class="two-col">
+      <div>
+        <h2>Certifications</h2>
+        <ul class="plain">
+          <li><b>Cribl Certified Admin: Stream</b><br><span class="muted">Cribl</span></li>
+          <li><b>Datadog Fundamentals</b><br><span class="muted">Datadog</span></li>
+          <li><b>New Relic Verified Foundations</b><br><span class="muted">New Relic</span></li>
+        </ul>
+        <div class="subhead"><h3>Previously held</h3><span class="badge">Inactive</span></div>
+        <ul class="plain inactive">
+          <li><b>Cisco Certified Network Associate (CCNA)</b><br><span class="muted">Cisco</span></li>
+          <li><b>Palo Alto Networks Certified Network Security Engineer (PCNSE)</b><br><span class="muted">Palo Alto Networks</span></li>
+          <li><b>CompTIA Security+</b><br><span class="muted">CompTIA</span></li>
+          <li><b>Qualys Certified Specialist: VMDR</b><br><span class="muted">Qualys</span></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Education</h2>
+        <ul class="plain">
+          <li><b>Doctor of Education, Computer Science</b><br><span class="muted">Judson University, Elgin, IL · In progress</span></li>
+          <li><b>M.S., Cybersecurity</b><br><span class="muted">Mercy University, New York, NY</span></li>
+          <li><b>B.E., Electronics &amp; Communications Engineering</b><br><span class="muted">Osmania University, India</span></li>
+          <li><b>Diploma, Electronics &amp; Communications Engineering</b><br><span class="muted">State Board of Technical Education &amp; Training, India</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>I'm available for C2C contract roles in network security engineering, and always happy to talk about network design, security and operations. LinkedIn is the best way to reach me:</p>
+    <p><a class="btn" href="https://www.linkedin.com/in/syedsadulmateen/" target="_blank" rel="noopener">Message me on LinkedIn</a></p>
+    <p class="muted">linkedin.com/in/syedsadulmateen</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Sadul Mateen Syed</div>
+</footer>
+
+<script>
+  // Photo: no right-click menu, no dragging
+  (function () {
+    var p = document.querySelector('.portrait');
+    if (!p) return;
+    p.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+    p.addEventListener('dragstart', function (e) { e.preventDefault(); });
+  })();
+
+  // Smooth glide for in-page links (keyboard Tab moves stay instant).
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var target = document.getElementById(a.getAttribute('href').slice(1));
+    if (!target) return;
+    e.preventDefault();
+    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    history.pushState(null, '', a.getAttribute('href'));
+    if (target.id === 'main') target.focus({ preventScroll: true });
+  });
+
+  // Packet journey: move the packet with the scroll, stop by stop.
+  (function () {
+    var j = document.querySelector('.journey');
+    if (!j) return;
+    var stops = [].slice.call(j.querySelectorAll('.stop'));
+    var secs = stops.map(function (s) { return document.getElementById(s.dataset.for); });
+    var hero = document.querySelector('.hero'), end = document.getElementById('contact');
+    var status = j.querySelector('.status span'), n = stops.length;
+    stops.forEach(function (s, i) { s.style.setProperty('--sf', i / (n - 1)); });
+    var ticking = false;
+    function update() {
+      ticking = false;
+      var line = innerHeight * 0.45;                      // a section "arrives" when its top passes this line
+      var at = secs.map(function (s) { return s.getBoundingClientRect().top - line; });
+      var p = 0, here = -1;
+      for (var i = 0; i < n; i++) if (at[i] <= 0) here = i;
+      if (here < 0) p = 0;
+      else if (here === n - 1) p = 1;
+      else {
+        var a = at[here], b = at[here + 1];               // a <= 0 < b
+        p = (here + (-a) / (b - a)) / (n - 1);
+      }
+      j.style.setProperty('--p', (p * 100).toFixed(2) + '%');
+      stops.forEach(function (s, i) { s.classList.toggle('on', i <= here); s.classList.toggle('here', i === here); });
+      var delivered = end.getBoundingClientRect().top - line <= 0 || (innerHeight + scrollY >= document.documentElement.scrollHeight - 4);
+      j.classList.toggle('done', delivered);
+      status.textContent = delivered ? 'Delivered' : 'In transit';
+      j.classList.toggle('show', hero.getBoundingClientRect().bottom < innerHeight * 0.5);
+    }
+    function ask() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
+    addEventListener('scroll', ask, { passive: true });
+    addEventListener('resize', ask);
+    update();
+  })();
+
+  // Count the result numbers up once when they come into view.
+  (function () {
+    var nums = document.querySelectorAll('[data-count]');
+    if (!nums.length || !('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var run = function (el) {
+      var end = parseFloat(el.dataset.count), dec = +(el.dataset.decimals || 0), suf = el.dataset.suffix || '';
+      var t0 = null, dur = 1200;
+      var step = function (t) {
+        if (!t0) t0 = t;
+        var p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
+        el.textContent = (end * e).toFixed(dec) + suf;
+        if (p < 1) requestAnimationFrame(step); else el.textContent = end.toFixed(dec) + suf;
+      };
+      requestAnimationFrame(step);
+    };
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { run(e.target); io.unobserve(e.target); } });
+    }, { threshold: 0.6 });
+    nums.forEach(function (n) { io.observe(n); });
+  })();
+
+  // Underline the menu link for the section currently on screen.
+  (function () {
+    var links = document.querySelectorAll('nav a[href^="#"]');
+    var byId = {};
+    links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
+    var sections = Object.keys(byId).map(function (id) { return document.getElementById(id); }).filter(Boolean);
+    if (!('IntersectionObserver' in window) || !sections.length) return;
+    var visible = {};
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { visible[e.target.id] = e.isIntersecting; });
+      var current = null;
+      for (var i = 0; i < sections.length; i++) { if (visible[sections[i].id]) { current = sections[i].id; break; } }
+      links.forEach(function (a) { a.removeAttribute('aria-current'); });
+      if (current) {
+        var link = byId[current];
+        link.setAttribute('aria-current', 'true');
+        var bar = link.parentNode;
+        if (bar.scrollWidth > bar.clientWidth) {
+          var left = link.offsetLeft - bar.offsetLeft, right = left + link.offsetWidth;
+          if (left < bar.scrollLeft) bar.scrollLeft = left - 20;
+          else if (right > bar.scrollLeft + bar.clientWidth) bar.scrollLeft = right - bar.clientWidth + 20;
+        }
+      }
+    }, { rootMargin: '-56px 0px -55% 0px' });
+    sections.forEach(function (s) { io.observe(s); });
+  })();
+</script>
+
+</body>
+</html>
